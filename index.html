@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>投递 SOP · Rainy</title>
+<style>
+  :root{
+    --ink:#1b1a18; --sub:#6b6560; --line:#e6e1da; --bg:#f7f5f1; --card:#ffffff;
+    --a:#2f5d7c; --b:#7c5a2f;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:980px; margin:0 auto; padding:56px 24px 72px;}
+  header.top{border-bottom:1px solid var(--line); padding-bottom:28px; margin-bottom:32px;}
+  .eyebrow{font-size:12px; letter-spacing:.28em; color:var(--sub); text-transform:uppercase; margin:0 0 10px;}
+  h1{
+    font-family:"Noto Serif SC","Songti SC","SimSun",serif;
+    font-size:clamp(30px,4.4vw,42px); line-height:1.25; margin:0 0 12px; font-weight:700;
+  }
+  .lede{margin:0; color:var(--sub); font-size:15px; max-width:640px;}
+  .count{font-size:13px; color:var(--sub); margin-top:14px;}
+  .count b{color:var(--ink); font-weight:600;}
+
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:20px;}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:14px; padding:26px 24px 20px;
+    display:flex; flex-direction:column; gap:12px; position:relative; overflow:hidden;
+    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .card::before{content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background:var(--a);}
+  .card.b::before{background:var(--b);}
+  .card:hover{transform:translateY(-3px); box-shadow:0 12px 28px rgba(27,26,24,.08); border-color:#d9d2c8;}
+  .kicker{font-size:11.5px; letter-spacing:.2em; color:var(--sub);}
+  .card h2{margin:0; font-size:21px; font-weight:700;}
+  .card p{margin:0; font-size:14px; color:var(--sub);}
+  .steps{margin:2px 0 0; padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:6px;}
+  .steps li{font-size:12px; color:#4a4642; background:#faf8f5; border:1px solid var(--line); border-radius:999px; padding:3px 10px;}
+  .links{display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; padding-top:14px;}
+  .btn{
+    display:inline-flex; align-items:center; gap:6px; font-size:13.5px; text-decoration:none;
+    padding:8px 14px; border-radius:9px; border:1px solid var(--line); color:var(--ink); background:#fcfbf9;
+    transition:background .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .btn:hover{background:var(--ink); color:#fff; border-color:var(--ink);}
+  .btn.ghost{background:transparent;}
+
+  section.prep{margin-top:36px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:24px 24px 18px;}
+  section.prep h3{margin:0 0 10px; font-size:16px; font-weight:700;}
+  section.prep ul{margin:0; padding-left:18px; font-size:14px; color:#4a4642;}
+  section.prep li{margin:4px 0;}
+  section.prep li b{color:var(--ink);}
+  footer{margin-top:44px; padding-top:22px; border-top:1px solid var(--line); font-size:13px; color:var(--sub); display:flex; flex-wrap:wrap; gap:10px 18px; justify-content:space-between;}
+  footer a{color:var(--sub); text-decoration:none; border-bottom:1px solid #d8d2c9;}
+  footer a:hover{color:var(--ink); border-color:var(--ink);}
+  @media (max-width:520px){ .wrap{padding:40px 18px 56px;} .card{padding:22px 18px 18px;} }
+  @media print{ body{background:#fff;} .card:hover{transform:none; box-shadow:none;} .btn{display:none;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <p class="eyebrow">Application Playbook</p>
+    <h1>投递 SOP</h1>
+    <p class="lede">两个招聘平台的投递流程手册：每一步做什么、话术怎么写、什么时候收手。都做成单页，手机直接看。</p>
+    <p class="count">共 <b>2</b> 份 SOP · 覆盖 BOSS 直聘 / 实习僧</p>
+  </header>
+
+  <main class="grid">
+
+    <article class="card">
+      <span class="kicker">主用平台</span>
+      <h2>BOSS 直聘投递</h2>
+      <p>从筛岗到跟进复盘的全流程：先看 JD 匹配再打招呼，回复之后才发一张按岗位定制的简历，投完记录状态，避免重复投同一家。</p>
+      <ul class="steps">
+        <li>筛岗</li><li>打招呼</li><li>回复后发定制简历</li><li>跟进</li><li>复盘</li>
+      </ul>
+      <div class="links">
+        <a class="btn" href="https://rainyland.github.io/job-hunting-sop/boss-sop.html" target="_blank" rel="noopener">打开 BOSS SOP →</a>
+        <a class="btn ghost" href="https://rainyland.github.io/job-hunting-sop/" target="_blank" rel="noopener">封面页 →</a>
+      </div>
+    </article>
+
+    <article class="card b">
+      <span class="kicker">实习岗专用</span>
+      <h2>实习僧投递</h2>
+      <p>面向实习岗的完整流程：备料（一页 A4 简历 + 作品链接）、关键词检索、岗位预筛、按岗改招呼语、投递边界（不群发、不重复投）、跟进与记录。</p>
+      <ul class="steps">
+        <li>备料</li><li>检索</li><li>预筛</li><li>投递</li><li>招呼边界</li><li>跟进</li><li>记录</li>
+      </ul>
+      <div class="links">
+        <a class="btn" href="https://rainyland.github.io/shixiseng-sop/shixiseng-sop.html" target="_blank" rel="noopener">打开实习僧 SOP →</a>
+        <a class="btn ghost" href="https://rainyland.github.io/shixiseng-sop/" target="_blank" rel="noopener">封面页 →</a>
+      </div>
+    </article>
+
+  </main>
+
+  <section class="prep">
+    <h3>投递前先备好</h3>
+    <ul>
+      <li><b>一页 A4 简历</b>：按目标 JD 逐句改关键词（方向、工具、实习时长、每周天数、到岗时间），每家一份。</li>
+      <li><b>作品与代码入口</b>：简历顶部挂 GitHub 主页，每段经历旁挂对应仓库地址，发出一律先自己点一遍确认能打开。</li>
+      <li><b>到岗口径</b>：1 月至 3 月可全职到岗，开学后每周 5 天连续实习。</li>
+      <li><b>禁忌</b>：不群发、不重复投已投过的岗位、不编造未掌握的工具或经历。</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>Rainy · 投递流程手册</span>
+    <span><a href="https://rainyland.github.io/" target="_blank" rel="noopener">← 回到个人网站</a> &nbsp;·&nbsp; <a href="https://github.com/rainyland" target="_blank" rel="noopener">GitHub</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
